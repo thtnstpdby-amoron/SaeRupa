@@ -1,0 +1,4 @@
+Pillow>=10.1
+pystray>=0.19          # tray icon (optional; the app still works without it)
+psutil>=5.9            # lists every LAN IPv4 address reliably (optional)
+pywin32>=306; sys_platform == "win32"   # silent printing on Windows
